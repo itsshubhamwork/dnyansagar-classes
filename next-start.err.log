@@ -1,0 +1,6 @@
+[2026-05-19T09:20:21.927Z]  @firebase/firestore: Firestore (12.13.0): GrpcConnection RPC 'Listen' stream 0x685c7728 error. Code: undefined Message: undefined undefined: undefined
+[2026-05-19T09:20:21.928Z]  @firebase/firestore: Firestore (12.13.0): GRPC error has no .code
+[2026-05-19T09:20:21.929Z]  @firebase/firestore: Firestore (12.13.0): Could not reach Cloud Firestore backend. Connection failed 1 times. Most recent error: FirebaseError: [code=unknown]: undefined undefined: undefined
+This typically indicates that your device does not have a healthy Internet connection at the moment. The client will operate in offline mode until it is able to successfully connect to the backend.
+[2026-05-19T09:21:27.536Z]  @firebase/firestore: Firestore (12.13.0): GrpcConnection RPC 'Listen' stream 0x685c7729 error. Code: undefined Message: undefined undefined: undefined
+[2026-05-19T09:21:27.537Z]  @firebase/firestore: Firestore (12.13.0): GRPC error has no .code

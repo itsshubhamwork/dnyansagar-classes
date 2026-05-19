@@ -1,0 +1,12 @@
+
+> dnyansagar-frontend@0.1.0 dev
+> next dev -H 127.0.0.1 -p 3000 -p 3001
+
+   ▲ Next.js 15.5.3
+   - Local:        http://127.0.0.1:3001
+   - Network:      http://127.0.0.1:3001
+   - Environments: .env.local
+   - Experiments (use with caution):
+     ⨯ serverComponentsHmrCache
+
+ ✓ Starting...
